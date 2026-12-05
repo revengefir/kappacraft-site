@@ -14,3 +14,7 @@ Currently, I'm High School student and programming is my hobby. My favourite IT 
 Check out my projects on [GitHub](https://github.com/revengefir)!
 
 On this website you can see some info about me and projects that I've made.
+
+**Contacts**: 
+- Telegram: https://t.me/revengefir
+- Discord: revengefir
